@@ -1,0 +1,22 @@
+#time{
+  color: #B2B2B2;
+}
+
+
+#title{
+  /* 将文本居中显示 */
+  text-align: center;
+}
+
+p{
+  /* 设置行高 */
+  line-height: 2;
+  /* 设置首行缩进 */
+  text-indent: 2em;
+}
+
+#content-container{
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
